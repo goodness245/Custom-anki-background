@@ -65,6 +65,9 @@ def add_custom_background(web_content: WebContent, context):
                 
                 /* Make the default black text*/
                 color: black !important; 
+
+                font-weight: bold !important;
+
             }}
             
             /* Make the top bar background transparent so the image shows through */
